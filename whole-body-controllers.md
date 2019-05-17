@@ -17,4 +17,6 @@ WBC does not have a wiki. Here is the list of **OFFICIAL** documentation:
 #### Troubleshooting (Matlab issues):
 
 - refer to the [WBToolbox troubleshooting documentation](https://robotology.github.io/wb-toolbox/mkdocs/troubleshooting/)
-- issues documenting specific bugs: https://github.com/robotology/whole-body-controllers/issues/65, https://github.com/robotology/whole-body-controllers/issues/59 
+- issues documenting specific Matlab bugs: 
+     * https://github.com/robotology/whole-body-controllers/issues/65
+     * https://github.com/robotology/whole-body-controllers/issues/59 
