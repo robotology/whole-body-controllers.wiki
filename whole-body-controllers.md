@@ -13,6 +13,7 @@ WBC does not have a wiki. Here is the list of **OFFICIAL** documentation:
 #### How to run simulations and experiments
 
 - [documentation folder](https://github.com/robotology/whole-body-controllers/tree/master/doc)
+- [statig GUI instructions](https://github.com/robotology/whole-body-controllers#static-gui-for-simulink)
 
 #### Troubleshooting (Matlab issues):
 
