@@ -23,6 +23,7 @@ In order to avoid duplicating documentation, please refer to this list of **OFFI
 - issues documenting specific Matlab bugs: 
      * https://github.com/robotology/whole-body-controllers/issues/65
      * https://github.com/robotology/whole-body-controllers/issues/59 
+     * https://github.com/robotology/whole-body-controllers/issues/67
 
 #### Troubleshooting (control issues):
 
