@@ -1,19 +1,21 @@
-WBC does not have a wiki. Here is the list of **OFFICIAL** documentation:
+In order to avoid duplicating documentation, please refer to this list of **OFFICIAL** documentation:
 
-#### Installation and usage:
+#### WBC installation and usage:
 
-- follow the [README](https://github.com/robotology/whole-body-controllers/blob/master/README.md)
-
-#### Specific controllers description:
-
-- [fixed-base-joints-control](controllers/fixed-base-joints-control/README.md)
-- [floating-base-balancing-position-control](controllers/floating-base-balancing-position-control/README.md)
-- [floating-base-balancing-torque-control](controllers/floating-base-balancing-torque-control/README.md)
+- follow the repository [README](https://github.com/robotology/whole-body-controllers#installation-and-usage)
 
 #### How to run simulations and experiments
 
-- [documentation folder](https://github.com/robotology/whole-body-controllers/tree/master/doc)
+- [How-to-run-torqueBalancing-simulations-with-iCub](How-to-run-torqueBalancing-simulations-with-iCub.md)
+- [How-to-run-torqueBalancing-on-real-iCub](How-to-run-torqueBalancing-on-real-iCub.md)
+- [How-to-setup-the-robot-for-wbc-experiments](How-to-setup-the-robot-for-wbc-experiments.md)
 - [static GUI instructions](https://github.com/robotology/whole-body-controllers#static-gui-for-simulink)
+
+#### Specific controllers description:
+
+- [fixed-base-joints-torque-control](controllers/fixed-base-joints-torque-control/README.md)
+- [floating-base-balancing-position-control](controllers/floating-base-balancing-position-control/README.md)
+- [floating-base-balancing-torque-control](controllers/floating-base-balancing-torque-control/README.md)
 
 #### Troubleshooting (Matlab issues):
 
