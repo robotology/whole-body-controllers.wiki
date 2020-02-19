@@ -13,9 +13,9 @@ In order to avoid duplicating documentation, please refer to this list of **OFFI
 
 #### Specific controllers description:
 
-- [fixed-base-joints-torque-control](https://github.com/robotology/whole-body-controllers/controllers/fixed-base-joints-torque-control/README.md)
-- [floating-base-balancing-position-control](https://github.com/robotology/whole-body-controllers/controllers/floating-base-balancing-position-control/README.md)
-- [floating-base-balancing-torque-control](https://github.com/robotology/whole-body-controllers/controllers/floating-base-balancing-torque-control/README.md)
+- [fixed-base-joints-torque-control](https://github.com/robotology/whole-body-controllers/blob/master/controllers/fixed-base-joints-torque-control/README.md)
+- [floating-base-balancing-position-control](https://github.com/robotology/whole-body-controllers/blob/master/controllers/floating-base-balancing-position-control/README.md)
+- [floating-base-balancing-torque-control](https://github.com/robotology/whole-body-controllers/blob/master/controllers/floating-base-balancing-torque-control/README.md)
 
 #### Troubleshooting (Matlab issues):
 
