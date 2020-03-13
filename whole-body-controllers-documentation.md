@@ -20,7 +20,7 @@ In order to avoid duplicating documentation, please refer to this list of **OFFI
 #### Troubleshooting (Installation issues):
 
 - issue detailing better the ways to add the required paths to Matlab:
-      * https://github.com/robotology/whole-body-controllers/issues/68
+     * https://github.com/robotology/whole-body-controllers/issues/68
 
 #### Troubleshooting (Matlab issues):
 
