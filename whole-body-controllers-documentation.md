@@ -17,6 +17,11 @@ In order to avoid duplicating documentation, please refer to this list of **OFFI
 - [floating-base-balancing-position-control](https://github.com/robotology/whole-body-controllers/blob/master/controllers/floating-base-balancing-position-control/README.md)
 - [floating-base-balancing-torque-control](https://github.com/robotology/whole-body-controllers/blob/master/controllers/floating-base-balancing-torque-control/README.md)
 
+#### Troubleshooting (Installation issues):
+
+- issue detailing better the ways to add the required paths to Matlab:
+      * https://github.com/robotology/whole-body-controllers/issues/68
+
 #### Troubleshooting (Matlab issues):
 
 - refer to the [WBToolbox troubleshooting documentation](https://robotology.github.io/wb-toolbox/mkdocs/troubleshooting/)
