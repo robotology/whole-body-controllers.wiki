@@ -6,9 +6,9 @@ In order to avoid duplicating documentation, please refer to this list of **OFFI
 
 #### How to run simulations and experiments
 
-- [How-to-run-torqueBalancing-simulations-with-iCub](https://github.com/robotology/whole-body-controllers/blob/master/doc/How-to-run-torqueBalancing-simulations-with-iCub.md)
-- [How-to-run-torqueBalancing-on-real-iCub](https://github.com/robotology/whole-body-controllers/blob/master/doc/How-to-run-torqueBalancing-on-real-iCub.md)
-- [How-to-setup-the-robot-for-wbc-experiments](https://github.com/robotology/whole-body-controllers/blob/master/doc/How-to-setup-the-robot-for-wbc-experiments.md)
+- [How-to-run-controllers-with-gazebo-simulator](https://github.com/robotology/whole-body-controllers/blob/master/doc/How-to-run-controllers-with-gazebo-simulator.md)
+- [How-to-run-controllers-on-real-iCub](https://github.com/robotology/whole-body-controllers/blob/master/doc/How-to-run-controllers-on-real-iCub.md)
+- [How-to-setup-iCub-for-wbc-experiments](https://github.com/robotology/whole-body-controllers/blob/master/doc/How-to-setup-iCub-for-wbc-experiments.md)
 - [static GUI instructions](https://github.com/robotology/whole-body-controllers#static-gui-for-simulink)
 
 #### Specific controllers description:
