@@ -30,6 +30,7 @@ In order to avoid duplicating documentation, please refer to this list of **OFFI
      * https://github.com/robotology/whole-body-controllers/issues/65
      * https://github.com/robotology/whole-body-controllers/issues/59 
      * https://github.com/robotology/whole-body-controllers/issues/67
+     * https://github.com/robotology/whole-body-controllers/issues/93
 
 #### Troubleshooting (control issues):
 
