@@ -16,7 +16,7 @@ In order to avoid duplicating documentation, please refer to this list of **OFFI
 - [fixed-base-joints-torque-control](https://github.com/robotology/whole-body-controllers/tree/master/controllers/fixed-base-joints-torque-control/README.md)
 - [floating-base-balancing-position-control](https://github.com/robotology/whole-body-controllers/blob/master/controllers/floating-base-balancing-position-control/README.md)
 - [floating-base-balancing-torque-control](https://github.com/robotology/whole-body-controllers/blob/master/controllers/floating-base-balancing-torque-control/README.md)
-- [floating-base-jerk-control](https://github.com/robotology/whole-body-controllers/blob/devel/controllers/floating-base-jerk-control/README.md)
+- [floating-base-jerk-control](https://github.com/robotology/whole-body-controllers/blob/master/controllers/floating-base-jerk-control/README.md)
 - [simulink-balancing-simulator](https://github.com/robotology/whole-body-controllers/blob/master/controllers/simulink-balancing-simulator/README.md)
 
 #### Troubleshooting (installation issues):
